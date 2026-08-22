@@ -22,7 +22,7 @@
 
 ```typescript
 const VanshGour = {
-  title:            "CS Student & Aspiring Developer",
+  title:            "DS Student & Aspiring Developer",
   stack: {
     languages:      ["Java", "Python", "JavaScript", "HTML", "CSS", "SQL"],
     concepts:       ["OOP", "DBMS", "Operating Systems"],
