@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=220&section=header&text=Vansh%20Gour&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Software%20Engineer%20%7C%20Distributed%20Systems%20%26%20Full-Stack%20AI&descAlignY=58&descSize=19" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=220&section=header&text=Vansh%20Gour&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Software%20Engineer%20%7C%20Distributed%20Systems%20and%20Full-Stack%20AI&descAlignY=58&descSize=19" width="100%"/>
 </p>
 
 <p align="center">
@@ -26,21 +26,15 @@
 
 ## 👨‍💻 About Me
 
-```typescript
-const VanshGour = {
-  pronouns:         "he/him",
-  status:           "Final-year B.Tech Data Science student (graduating Jun 2027)",
-  currentFocus:     "High-throughput backend systems, in-memory caching & full-stack AI engineering",
-  coreStack: {
-    backend:        ["Java", "Spring Boot", "Python", "FastAPI", "RESTful APIs", "JWT"],
-    databases:      ["PostgreSQL", "Redis (Cache-Aside Pattern)"],
-    frontend:       ["React", "Vite", "Tailwind CSS"],
-    devopsTesting:  ["Docker", "Docker Compose", "k6", "JUnit 5", "Postman", "Git"],
-  },
-  problemSolving:   "150+ LeetCode problems solved (DSA, OOP, Concurrency)",
-  seeking:          ["Software Engineer Intern", "Backend Developer", "Full-Stack Roles"],
-};
-```
+> **Final-year B.Tech Data Science student** (graduating June 2027) with a deep focus on **high-throughput distributed architectures, in-memory caching, and full-stack AI engineering**.
+
+* 🔭 **What I'm Building**: High-performance backend architectures with **Java, Spring Boot & Redis**, and modern full-stack web applications with **Python, FastAPI, React & LLMs**.
+* ⚡ **Engineering Highlights**:
+  * Built **[SpeedLink](https://github.com/VanshGour/url-shortener)**, a distributed URL shortener sustaining **3,000+ req/s** with sub-20ms latency via a multi-tier **Redis Cache-Aside** pattern.
+  * Developed **[CareerPilot AI](https://github.com/VanshGour/CareerPilot-AI)**, an automated ATS resume compliance auditor & mock interview platform powered by **FastAPI & Groq LPUs**.
+* 💡 **Problem Solving**: Solved **150+ LeetCode problems** across Data Structures, Algorithms, Concurrency, and System Design patterns.
+* 🎯 **Goals**: Actively seeking **Software Engineer Intern** & **Junior Backend / Full-Stack** engineering roles.
+* 📫 **Let's Connect**: Reach me on [LinkedIn](https://linkedin.com/in/vansh-gour-3632b0292) or via [vanshgour52@gmail.com](mailto:vanshgour52@gmail.com).
 
 ---
 
