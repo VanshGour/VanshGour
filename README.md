@@ -1,36 +1,44 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Vansh%20Gour&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=CS%20Student%20%7C%20Developer%20%7C%20Problem%20Solver&descAlignY=55&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=220&section=header&text=Vansh%20Gour&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Software%20Engineer%20%7C%20Distributed%20Systems%20%26%20Full-Stack%20AI&descAlignY=58&descSize=19" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7dd3fc&center=true&vCenter=true&width=600&lines=Java+%26+Python+Developer;Building+DataSip+%F0%9F%92%A7;CS+Student+%7C+OOP+%7C+DBMS+%7C+OS;Open+to+Opportunities+%F0%9F%9A%80;Learning+Every+Single+Day" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Software+Engineer+Intern;Building+SpeedLink%3A+Distributed+URL+Shortener+(3k%2B+req%2Fs)+%E2%9A%A1;Building+CareerPilot+AI%3A+Full-Stack+Job+Application+Copilot+%F0%9F%A4%96;Java+%E2%80%A2+Python+%E2%80%A2+Spring+Boot+%E2%80%A2+FastAPI+%E2%80%A2+Redis+%E2%80%A2+PostgreSQL;150%2B+LeetCode+Problems+Solved+%F0%9F%92%A1;Open+to+Software+Engineering+Opportunities+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-%237dd3fc?style=for-the-badge&logo=briefcase&logoColor=white" />
+  <a href="https://linkedin.com/in/vansh-gour-3632b0292">
+    <img src="https://img.shields.io/badge/Open%20to%20Work-%232563eb?style=for-the-badge&logo=briefcase&logoColor=white" />
+  </a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=VanshGour&style=for-the-badge&color=7dd3fc&label=PROFILE+VIEWS" />
+  <a href="https://linkedin.com/in/vansh-gour-3632b0292">
+    <img src="https://img.shields.io/badge/LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   &nbsp;
-  <img src="https://img.shields.io/github/followers/VanshGour?style=for-the-badge&color=7dd3fc&labelColor=0d1117&label=FOLLOWERS" />
+  <img src="https://komarev.com/ghpvc/?username=VanshGour&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" />
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/VanshGour?style=for-the-badge&color=2563eb&labelColor=0f172a&label=FOLLOWERS" />
 </p>
 
 ---
 
-## 🧠 Who I Am
+## 👨‍💻 About Me
 
 ```typescript
 const VanshGour = {
-  title:            "DS Student & Aspiring Developer",
-  stack: {
-    languages:      ["Java", "Python", "JavaScript", "HTML", "CSS", "SQL"],
-    concepts:       ["OOP", "DBMS", "Operating Systems"],
-    frontend:       ["HTML", "CSS", "JavaScript"],
+  pronouns:         "he/him",
+  status:           "Final-year B.Tech Data Science student (graduating Jun 2027)",
+  currentFocus:     "High-throughput backend systems, in-memory caching & full-stack AI engineering",
+  coreStack: {
+    backend:        ["Java", "Spring Boot", "Python", "FastAPI", "RESTful APIs", "JWT"],
+    databases:      ["PostgreSQL", "Redis (Cache-Aside Pattern)"],
+    frontend:       ["React", "Vite", "Tailwind CSS"],
+    devopsTesting:  ["Docker", "Docker Compose", "k6", "JUnit 5", "Postman", "Git"],
   },
-  launchedProjects: ["DataSip — Personalized Micro Learning Platform"],
-  status:           "Currently building DataSip 💧",
-  openTo:           ["Internships", "Open Source", "Collaborations", "Full-time Roles"],
+  problemSolving:   "150+ LeetCode problems solved (DSA, OOP, Concurrency)",
+  seeking:          ["Software Engineer Intern", "Backend Developer", "Full-Stack Roles"],
 };
 ```
 
@@ -38,96 +46,116 @@ const VanshGour = {
 
 ## 🚀 Featured Projects
 
-### 💧 DataSip
-> A personalized micro learning platform that delivers bite-sized knowledge tailored to you.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">⚡ SpeedLink – Distributed URL Shortener</h3>
+      <p align="center">
+        <a href="https://github.com/VanshGour/url-shortener">
+          <img src="https://img.shields.io/badge/GitHub-Repository-%232563eb?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <p>A high-performance URL shortener architected for high-concurrency read throughput and low-latency redirection.</p>
+      <ul>
+        <li><b>3,000+ req/s</b> throughput handled in Grafana k6 stress tests.</li>
+        <li><b>87% latency reduction</b> (p95 from 150ms to 20ms) via <b>Redis Cache-Aside</b> with Lettuce pooling.</li>
+        <li><b>Collision-free Base62 encoding</b> with salt offset & 60s <b>sentinel caching</b> (anti-penetration DDoS shield).</li>
+        <li>Distributed IP rate-limiting via atomic <b>Redis Lua scripts</b> and async click analytics.</li>
+      </ul>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=java,spring,redis,postgres,docker&perline=5" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🤖 CareerPilot AI – Full-Stack Career Copilot</h3>
+      <p align="center">
+        <a href="https://github.com/VanshGour/CareerPilot-AI">
+          <img src="https://img.shields.io/badge/GitHub-Repository-%232563eb?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <p>An end-to-end AI platform guiding job seekers from ATS resume auditing to technical mock interview simulations.</p>
+      <ul>
+        <li><b>ATS Compliance Engine</b>: PyMuPDF-powered layout parsing, contact validation & 0–100 compatibility scoring.</li>
+        <li><b>AI Resume Coach</b>: Automated bullet point rewrites adhering to Google's XYZ formula.</li>
+        <li><b>Sub-second LLM Inference</b>: Hardware-accelerated Groq API integration with strict Pydantic JSON validation.</li>
+        <li><b>Job Pipeline CRM</b>: Multi-stage Kanban tracking pipeline with stateless JWT authentication.</li>
+      </ul>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=python,fastapi,react,postgres,docker&perline=5" />
+      </p>
+    </td>
+  </tr>
+</table>
 
-<p>
-  <a href="https://github.com/VanshGour/DataSip">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshGour&repo=DataSip&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" />
-  </a>
-</p>
-
-| Layer | Technology |
-|---|---|
-| Language | Python / JavaScript |
-| Frontend | HTML, CSS, JavaScript |
-| Backend | Python |
-| Database | SQL / DBMS |
-| Concepts | OOP, Data Structures |
-
-<p>
-  <a href="https://github.com/VanshGour/DataSip">
-    <img src="https://img.shields.io/badge/Code-%237dd3fc?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<details>
+  <summary><b>📂 Additional Project: DataSip – Micro-Learning Platform</b></summary>
+  <br/>
+  <blockquote>
+    A personalized micro-learning platform delivering bite-sized knowledge tailored to user preferences and paced learning schedules. Built with Python, JavaScript, and SQL.
+    <br/><br/>
+    👉 <a href="https://github.com/VanshGour/DataSip"><b>Explore DataSip on GitHub</b></a>
+  </blockquote>
+</details>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Arsenal
 
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,sql" />
-</p>
+<div align="center">
 
-**Frontend**
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,python,sql,js,ts,html,css&perline=7" /> |
+| **Backend & Caching** | <img src="https://skillicons.dev/icons?i=spring,fastapi,redis,postgres&perline=4" /> |
+| **Frontend & Styling** | <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css&perline=5" /> |
+| **DevOps, Testing & Tools** | <img src="https://skillicons.dev/icons?i=docker,git,github,postman,maven,linux,vscode&perline=7" /> |
 
-**Dev Tools**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
+</div>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub & Performance Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VanshGour&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=cdd6f4&hide_border=false" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=VanshGour&show_icons=true&theme=tokyonight&border_color=3b82f6&title_color=60a5fa&icon_color=60a5fa&text_color=94a3b8&hide_border=false" height="175" />
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VanshGour&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=cdd6f4&hide_border=false" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VanshGour&layout=compact&theme=tokyonight&border_color=3b82f6&title_color=60a5fa&text_color=94a3b8&hide_border=false" height="175" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=VanshGour&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" />
-</p>
-
----
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=VanshGour&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=4" />
+  <img src="https://streak-stats.demolab.com?user=VanshGour&theme=tokyonight&border=3b82f6&ring=3b82f6&fire=3b82f6&currStreakLabel=60a5fa" />
 </p>
 
 ---
 
-## 📈 Contribution Graph
+## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VanshGour&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VanshGour&theme=tokyo-night&color=3b82f6&line=60a5fa&point=ffffff&area=true&hide_border=true" width="100%" />
 </p>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vansh-gour-3632b0292/">
-    <img src="https://img.shields.io/badge/LinkedIn-%237dd3fc?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://x.com/VanshGour6">
-    <img src="https://img.shields.io/badge/Twitter%20%2F%20X-%237dd3fc?style=for-the-badge&logo=x&logoColor=white" />
+  <a href="https://linkedin.com/in/vansh-gour-3632b0292">
+    <img src="https://img.shields.io/badge/LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
   <a href="mailto:vanshgour52@gmail.com">
-    <img src="https://img.shields.io/badge/Email-%237dd3fc?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-%23EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/VanshGour">
+    <img src="https://img.shields.io/badge/GitHub-%23181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://x.com/VanshGour6">
+    <img src="https://img.shields.io/badge/Twitter%20%2F%20X-%23000000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=120&section=footer" width="100%"/>
 </p>
