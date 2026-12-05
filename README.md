@@ -111,9 +111,9 @@
 ## 📊 GitHub & Performance Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VanshGour&show_icons=true&theme=tokyonight&border_color=3b82f6&title_color=60a5fa&icon_color=60a5fa&text_color=94a3b8&hide_border=false" height="175" />
+  <img src="https://github-stats-extended.vercel.app/api?username=VanshGour&show_icons=true&theme=tokyonight&border_color=3b82f6&title_color=60a5fa&icon_color=60a5fa&text_color=94a3b8&hide_border=false" height="175" />
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VanshGour&layout=compact&theme=tokyonight&border_color=3b82f6&title_color=60a5fa&text_color=94a3b8&hide_border=false" height="175" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=VanshGour&layout=compact&theme=tokyonight&border_color=3b82f6&title_color=60a5fa&text_color=94a3b8&hide_border=false" height="175" />
 </p>
 
 <p align="center">
@@ -125,7 +125,7 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VanshGour&theme=tokyo-night&color=3b82f6&line=60a5fa&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VanshGour&theme=tokyo-night&color=3b82f6&line=60a5fa&point=ffffff&area=true&hide_border=true" width="100%" />
 </p>
 
 ---
