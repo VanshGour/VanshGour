@@ -3,7 +3,9 @@
 </p>
 
 <p align="center">
-  <b>Shipping Scalable Systems &amp; AI Products • Creator of <a href="https://github.com/VanshGour/url-shortener">SpeedLink</a> &amp; <a href="https://github.com/VanshGour/CareerPilot-AI">CareerPilot AI</a> • 150+ LeetCode</b>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=750&lines=Shipping+Scalable+Systems+%26+AI+Products;Creator+of+SpeedLink+%26+CareerPilot+AI;150%2B+LeetCode" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
