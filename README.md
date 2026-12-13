@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Software+Engineer+Intern;Building+SpeedLink%3A+Distributed+URL+Shortener+(3k%2B+req%2Fs)+%E2%9A%A1;Building+CareerPilot+AI%3A+Full-Stack+Job+Application+Copilot+%F0%9F%A4%96;Java+%E2%80%A2+Python+%E2%80%A2+Spring+Boot+%E2%80%A2+FastAPI+%E2%80%A2+Redis+%E2%80%A2+PostgreSQL;150%2B+LeetCode+Problems+Solved+%F0%9F%92%A1;Open+to+Software+Engineering+Opportunities+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <b>Shipping Scalable Systems &amp; AI Products • Creator of <a href="https://github.com/VanshGour/url-shortener">SpeedLink</a> &amp; <a href="https://github.com/VanshGour/CareerPilot-AI">CareerPilot AI</a> • 150+ LeetCode</b>
 </p>
 
 <p align="center">
